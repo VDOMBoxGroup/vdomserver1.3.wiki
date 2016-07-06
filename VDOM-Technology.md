@@ -12,9 +12,9 @@ The main job of the application server is to answer to a request by rendering al
 
 Each of the component support events trigged by the user & sent to the event engine of their direct container (or at least this one which difine the rendering technology they use) this is explicitely defined in E²VDOM.
 
+VDOM is not define by any language and virtually any language can be use to implement the application server that implement VDOM technology. But in the case of this implementation we are using Python.
 
 
-La technologie VDOM n’impose pas le langage d’implémentation de la logique comportementale du composant, pour des raisons de simplicité d’implémentation celui-ci est normalement le même que le serveur d’application VDOM associé au composant. Dans sa version actuelle le langage est '''python'''.
 
 Un composant VDOM de façon pratique est stocké sous la forme d’un fichier XML qui contient l’ensemble des caractéristiques de celui-ci, bien que ce fichier puisse être généré à la main, un logiciel permet de le générer plus facilement. Ce logiciel se nomme VDOM Type editor.
 
