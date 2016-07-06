@@ -18,3 +18,7 @@ Each software component are stored as an XML file used by the VDOM Application s
 
 ![VDOM Type Editor](https://upload.wikimedia.org/wikipedia/commons/thumb/6/62/VDOM_Type_Editor.png/778px-VDOM_Type_Editor.png)
 
+This file is kind of equivalent of Class in OOP, all this files are registered in the Application Server and used to create the instance of the component during VDOM Structure Compilation process.
+
+## VDOM Component - Definition ##
+
