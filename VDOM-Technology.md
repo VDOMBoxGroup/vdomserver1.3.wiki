@@ -20,7 +20,7 @@ Each software component are stored as an XML file used by the VDOM Application s
 
 This file is kind of equivalent of Class in OOP, all this files are registered in the Application Server and used to create the instance of the component during VDOM Structure Compilation process.
 
-## VDOM Component - Definition ##
+## VDOM Components - Definition ##
 
 The implementation of VDOM Technology had 2 majors steps, the first one that came with the V1 of the VDOM Application server made in 1998 and a more advanced version with the actual V2 developped from 2007.
 
