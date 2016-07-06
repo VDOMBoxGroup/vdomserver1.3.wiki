@@ -1,0 +1,20 @@
+## VDOM ##
+
+VDOM (Visual Dynamic Object Model) is a technology invented by Nicolas Korboulewsky in 1997 and patented in August 1999 to be moved to Open Source in 2006 and publicaly published in 2016. The main goal of this technology was to bring to the industry all the main concept of Component oriented design for web based application but with a general extension to any other plateform like Desktop application as well as mobile. The main idear was to save time by encapsulating UI Components into reusable one. This technology is the root part of 2 mores : E²VDOM (Enhanced Event VDOM) to add an event system to the component and WHOLE (Web Hyper Object Linking & Embedding) that define a generic API System for VDOM Based applications.
+
+The implementation of this technology run in an application server (the source code is given here).
+
+## Principles ##
+
+VDOM Technology is based on Software components, it consist of visuals components (Class with a rendering method) that encapsulate their own logic define by a set of attributes statically define during the design process if they are part of the general UI or dynamically evaluated by using a description language as XML.
+
+The main job of the application server is to answer to a request by rendering all this components in a target technology (ex HTML) streamed to the client.
+
+Each of the component support events trigged by the user & sent to the event engine of their direct container (or at least this one which difine the rendering technology they use) this is explicitely defined in E²VDOM.
+
+
+
+La technologie VDOM n’impose pas le langage d’implémentation de la logique comportementale du composant, pour des raisons de simplicité d’implémentation celui-ci est normalement le même que le serveur d’application VDOM associé au composant. Dans sa version actuelle le langage est '''python'''.
+
+Un composant VDOM de façon pratique est stocké sous la forme d’un fichier XML qui contient l’ensemble des caractéristiques de celui-ci, bien que ce fichier puisse être généré à la main, un logiciel permet de le générer plus facilement. Ce logiciel se nomme VDOM Type editor.
+
