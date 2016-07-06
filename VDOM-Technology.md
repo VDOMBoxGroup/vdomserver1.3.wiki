@@ -24,7 +24,7 @@ This file is kind of equivalent of Class in OOP, all this files are registered i
 
 The implementation of VDOM Technology had 2 majors steps, the first one that came with the V1 of the VDOM Application server made in 1998 and a more advanced version with the actual V2 developped from 2007.
 
-The V1 provided mainly the encapsulation while the V2 enhance it with :+1:  
+The V1 provided mainly the encapsulation while the V2 enhance it with :  
   - Semantic separation of the components in 2 sub-types **Terminal Component** or **Container**
   - Multilingual native support
   - Self-consistant description of the component in a single XML file
