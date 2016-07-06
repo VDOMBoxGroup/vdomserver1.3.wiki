@@ -18,3 +18,4 @@ VDOM is not define by any language and virtually any language can be use to impl
 
 Un composant VDOM de façon pratique est stocké sous la forme d’un fichier XML qui contient l’ensemble des caractéristiques de celui-ci, bien que ce fichier puisse être généré à la main, un logiciel permet de le générer plus facilement. Ce logiciel se nomme VDOM Type editor.
 
+![VDOM Type Editor](https://commons.wikimedia.org/wiki/File%3AVDOM_Type_Editor.png)
