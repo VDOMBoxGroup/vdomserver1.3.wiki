@@ -14,8 +14,7 @@ Each of the component support events trigged by the user & sent to the event eng
 
 VDOM is not define by any language and virtually any language can be use to implement the application server that implement VDOM technology. But in the case of this implementation we are using Python.
 
-
-
-Un composant VDOM de façon pratique est stocké sous la forme d’un fichier XML qui contient l’ensemble des caractéristiques de celui-ci, bien que ce fichier puisse être généré à la main, un logiciel permet de le générer plus facilement. Ce logiciel se nomme VDOM Type editor.
+Each software component are stored as an XML file used by the VDOM Application server to rendre the output stream. Even if it's possible to build this file by Hand a software (VDOM Type Editor) is used to simplify the work :
 
 ![VDOM Type Editor](https://upload.wikimedia.org/wikipedia/commons/thumb/6/62/VDOM_Type_Editor.png/778px-VDOM_Type_Editor.png)
+
