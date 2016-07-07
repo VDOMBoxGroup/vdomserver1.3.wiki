@@ -53,9 +53,9 @@ The V1 provided mainly the encapsulation while the V2 enhance it with :
   <td><p>This component is the container of a VDOM Desktop Application. This application is run by the VDOM Desktop Virtual Application</p><p>The terminal components of this container are Desktop Form or Desktop Script</p></td>
 </tr>
 <tr>
-  <td><p><a href="/wiki/Fichier:VDOM_Type_Search_Index_Icon.png" class="image"><img alt="VDOM Type Search Index Icon.png" src="//upload.wikimedia.org/wikipedia/commons/0/03/VDOM_Type_Search_Index_Icon.png" width="46" height="50" data-file-width="46" data-file-height="50" /></a></p></td>
+  <td><p><img alt="VDOM Type Search Index Icon.png" src="http://upload.wikimedia.org/wikipedia/commons/0/03/VDOM_Type_Search_Index_Icon.png" width="46" height="50" data-file-width="46" data-file-height="50"/></p></td>
   <td><p>Full Text Index</p></td>
-  <td><p>Ce composant permet de gérer la base de données d’indexation plein texte. Il ne contient aucun composant terminal.</p></td>
+  <td><p>This is the container of the text indexing specific DB.</p></td>
 </tr>
 <tr>
    <td><p><img alt="VDOM Type Licence Application Icon.png" src="http://upload.wikimedia.org/wikipedia/commons/a/a8/VDOM_Type_Licence_Application_Icon.png" width="45" height="54" data-file-width="45" data-file-height="54" /></p></td>
@@ -75,23 +75,14 @@ The V1 provided mainly the encapsulation while the V2 enhance it with :
    </td>
 </tr>
 <tr>
-<td>
-<p><br /></p>
-</td>
-<td>
-<p>WebDAV Container</p>
-</td>
-<td>
-<p>Composant special permettant d’implémenter le protocole WebDAV dans une application VDOM. Il ne contient aucun autre composant.</p>
-</td>
+  <td><p><br /></p></td>
+  <td><p>WebDAV Container</p></td>
+  <td><p>This component </p></td>
 </tr>
 <tr>
-<td>
-<p><a href="/wiki/Fichier:VDOM_Type_XML_Icon.png" class="image"><img alt="VDOM Type XML Icon.png" src="//upload.wikimedia.org/wikipedia/commons/1/11/VDOM_Type_XML_Icon.png" width="55" height="56" data-file-width="55" data-file-height="56" /></a></p>
-</td>
-<td>
-<p>XML Container</p>
-</td>
+  <td><p><a href="/wiki/Fichier:VDOM_Type_XML_Icon.png" class="image"><img alt="VDOM Type XML Icon.png" src="http://upload.wikimedia.org/wikipedia/commons/1/11/VDOM_Type_XML_Icon.png" width="55" height="56" data-file-width="55" data-file-height="56" /></a></p>
+  </td>
+  <td><p>XML Container</p></td>
 <td>
 <p>Ce composant permet d’exposer une structure XML via l’accès à une URL. Il ne contient aucun autre composant.</p>
 </td>
